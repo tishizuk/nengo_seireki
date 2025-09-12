@@ -38,6 +38,13 @@ def seireki_to_wareki(seireki_year):
     return None, None
 
 def main():
+    # ページ設定（ブラウザタブのタイトルを設定）
+    st.set_page_config(
+        page_title="和暦・西暦変換アプリ",
+        page_icon="📅",
+        layout="wide"
+    )
+    
     st.title("和暦・西暦変換アプリ")
     st.markdown("---")
     
